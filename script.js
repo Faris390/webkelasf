@@ -190,7 +190,7 @@ window.kirimKeVPS = async function() {
             await muatPesan(); 
         }
     } catch (err) {
-        alert("Gagal mengirim, kamu saat ini ada di https. gunakan http://risshyt.asia untuk mengirim");
+        alert("Masih di tutup mas, hehe");
     }
 }
 
